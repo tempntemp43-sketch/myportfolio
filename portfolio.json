@@ -85,15 +85,15 @@
   ],
   "sectionTitles": {},
   "theme": {
-    "template": "editorial",
-    "primaryColor": "#15803d",
+    "template": "academic",
+    "primaryColor": "#7c82d5",
     "fontSet": "geometric",
-    "background": "mesh",
+    "background": "glow",
     "colorMode": "dark",
     "surfaceRadius": "rounded",
     "density": "comfortable",
-    "showNav": true,
-    "heroStyle": "classic"
+    "showNav": false,
+    "heroStyle": "centered"
   },
-  "updatedAt": "2026-12-07T16:28:23.769Z"
+  "updatedAt": "2026-12-07T16:31:55.560Z"
 }
